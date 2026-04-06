@@ -1,0 +1,68 @@
+{
+	"name": "Tank Battles",
+	"globIgnorePaths": [
+		"**/package.json",
+		"**/tsconfig.json"
+	],
+	"tree": {
+		"$className": "DataModel",
+        "Workspace": {
+            "$path": "out/services/workspace"
+        },
+        "Lighting": {
+            "$path": "out/services/lighting",
+            "$properties": {
+                "Ambient": [0.275,0.275,0.275],
+                "Brightness": 3,
+                "ColorShift_Bottom": [0, 0, 0],
+                "ColorShift_Top": [0, 0, 0],
+                "EnvironmentDiffuseScale": 1,
+                "EnvironmentSpecularScale": 1,
+                "GlobalShadows": true,
+                "LightingStyle": "Realistic",
+                "OutdoorAmbient": [0.275,0.275,0.275],
+                "PrioritizeLightingQuality": true,
+                "ShadowSoftness": 0.2,
+                "ClockTime": 17.5,
+                "GeographicLatitude": 0
+            }
+        },
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"server": {
+				"$path": "out/server/scripts"
+			}
+		},
+        "ServerStorage": {
+			"$className": "ServerStorage",
+			"$path": "out/server/storage"
+		},
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"rbxts_include": {
+				"$path": "include",
+				"node_modules": {
+					"$className": "Folder",
+					"@rbxts": {
+						"$path": "node_modules/@rbxts"
+					}
+				}
+			},
+			"client": {
+				"$path": "out/client/storage"
+			},
+            "shared": {
+                "$path": "out/shared"
+            }
+		},
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"client": {
+					"$path": "out/client/scripts"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+    "ClassName": "DepthOfFieldEffect",
+    "Properties": {
+        "Name": "DepthOfField",
+        "Enabled": true,
+        "FarIntensity": 0.1,
+        "FocusDistance": 0.05,
+        "InFocusRadius": 30,
+        "NearIntensity": 0.75
+    }
+}

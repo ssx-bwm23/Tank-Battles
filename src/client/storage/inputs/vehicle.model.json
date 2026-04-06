@@ -1,0 +1,86 @@
+{
+    "ClassName": "InputContext",
+    "Children": [
+        {
+            "ClassName": "InputAction",
+            "Name": "lock-aiming-drives",
+            "Children": [
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "keyboard",
+                    "Properties": {
+                        "KeyCode": "C"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "gamepad",
+                    "Properties": {
+                        "KeyCode": "Thumbstick1Down"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "touch",
+                    "Properties": {
+                        
+                    }
+                }
+            ]
+        },
+        {
+            "ClassName": "InputAction",
+            "Name": "sight",
+            "Children": [
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "keyboard",
+                    "Properties": {
+                        "KeyCode": "LeftShift"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "gamepad",
+                    "Properties": {
+                        "KeyCode": "ButtonL1"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "touch",
+                    "Properties": {
+                        
+                    }
+                }
+            ]
+        },
+        {
+            "ClassName": "InputAction",
+            "Name": "zoom",
+            "Children": [
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "mouse",
+                    "Properties": {
+                        "KeyCode": "MouseRightButton"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "gamepad",
+                    "Properties": {
+                        "KeyCode": "Thumbstick2Down"
+                    }
+                },
+                {
+                    "ClassName": "InputBinding",
+                    "Name": "touch",
+                    "Properties": {
+                        
+                    }
+                }
+            ]
+        }
+    ]
+}

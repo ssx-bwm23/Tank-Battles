@@ -1,0 +1,9 @@
+{
+    "ClassName": "SunRaysEffect",
+    "Properties": {
+        "Name": "SunRays",
+        "Enabled": true,
+        "Intensity": 0.12,
+        "Spread": 1
+    }
+}

@@ -1,0 +1,44 @@
+{
+	"name": "tank-battles",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"build": "rbxtsc",
+		"watch": "rbxtsc -w"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"devDependencies": {
+		"@rbxts/compiler-types": "^3.0.0-types.0",
+		"@rbxts/types": "^1.0.913",
+		"@typescript-eslint/eslint-plugin": "^8.57.2",
+		"@typescript-eslint/parser": "^8.57.2",
+		"eslint": "^10.1.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-prettier": "^5.5.5",
+		"eslint-plugin-roblox-ts": "^1.4.0",
+		"prettier": "^3.8.1",
+		"roblox-ts": "^3.0.0",
+		"typescript": "^5.9.2"
+	},
+	"dependencies": {
+		"@rbxts/jabby": "^0.5.1",
+		"@rbxts/jecs": "^0.10.4",
+		"@rbxts/jecs-spring": "^1.0.2-ts.1",
+		"@rbxts/planck": "^1.0.0",
+		"@rbxts/planck-jabby": "^1.0.0",
+		"@rbxts/planck-runservice": "^1.0.3",
+		"@rbxts/replecs": "^0.3.1",
+		"@rbxts/services": "^1.6.0",
+		"@rbxts/squash": "^3.0.0-ts.0",
+		"patch-package": "^8.0.1"
+	},
+    "overrides": {
+        "@rbxts/planck-jabby": {
+            "@rbxts/jabby": "0.5.1"
+        }
+    }
+}
